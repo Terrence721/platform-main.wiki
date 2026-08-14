@@ -1,0 +1,27 @@
+A personal demonstration workspace: all 13 real, MIT-licensed `@ngrx/platform` packages added module by module, with specific pieces **redesigned by choice** — not copied verbatim — where the point is a defensible, different architectural call instead of reproducing an existing one. Not affiliated with the upstream [@ngrx/platform](https://github.com/ngrx/platform) project.
+
+This wiki is a set of short pointers, not a duplicate of the real documentation — each page states one thing worth knowing and links to the authoritative source (`docs/`, `todo.md`, the issue/PR that did the work) rather than repeating it. For the full picture, start with [`README.md`](https://github.com/Terrence721/platform-main#readme) and [`todo.md`](https://github.com/Terrence721/platform-main/blob/main/todo.md) in the main repo.
+
+## Cross-cutting
+
+- [Composition over Inheritance](./⭐-Composition-Over-Inheritance) — why 6 real ngrx classes were redesigned off of `extends Observable`/`Subject`
+- [Schematics Consolidation](./⭐-Schematics-Consolidation) — 8 duplicated `ng-add` schematics merged into 1, on purpose, at a real cost
+- [Code Review Audit](./⭐-Code-Review-Audit) — the in-progress per-module, per-file review (issue [#32](https://github.com/Terrence721/platform-main/issues/32))
+- [Testing Strategy](./⭐-Testing-Strategy) — Vitest, the live HTML report, and a real 18x perf fix
+- [CI and Security](./⭐-CI-and-Security) — CodeQL findings, Dependabot remediation, Nx task-graph races
+
+## Modules
+
+Store-dependent (carry the composition-over-inheritance ripple):
+
+[Store](./⭐-Store) · [Schematics Core](./⭐-Schematics-Core) · [Entity](./⭐-Entity) · [Effects](./⭐-Effects) · [Operators](./⭐-Operators) · [Router Store](./⭐-Router-Store) · [Store Devtools](./⭐-Store-Devtools) · [Data](./⭐-Data) · [Schematics](./⭐-Schematics)
+
+No `@ngrx/store` dependency (no ripple to carry):
+
+[Component Store](./⭐-Component-Store) · [Signals](./⭐-Signals) · [Component](./⭐-Component) · [Eslint Plugin](./⭐-Eslint-Plugin)
+
+## Elsewhere
+
+- [Live test report](https://terrence721.github.io/platform-main/) / [at-a-glance summary](https://terrence721.github.io/platform-main/summary.html) — redeployed on every push to `main`
+- [Portfolio page](https://terrence721.github.io/platform-main/portfolio.html)
+- [GitHub Project board](https://github.com/users/Terrence721/projects/2)
