@@ -1,3 +1,5 @@
 `@ngrx/operators` — real source, 64/64 tests passing, 0 lint errors. Pure RxJS operator functions, audited clean — nothing here extends anything, so it's outside the scope of the [composition-over-inheritance](./⭐-Composition-Over-Inheritance) redesign entirely.
 
 Small module, real consequence: adding it unblocked `effects`' own `provide_effects.spec.ts`, which had been failing until `operators` existed to satisfy a dependency — `effects`' test count moved from 388/388 to 404/404 once this landed, though later test-suite changes have since moved it again (see [Effects](./⭐-Effects) for the current figure).
+
+[Code review audit](./⭐-Code-Review-Audit) complete: 4/4 files, **0 real bugs, 2 barrel-export gaps fixed** — `mapResponse`'s and `tapResponse`'s `observer` parameter types (`MapResponseObserver`/`TapResponseObserver`) were never `export`ed even from their own files, so the barrel had no way to re-export them. Chosen as the smallest remaining module (tying `component-store`'s own size) right after `component` closed.
