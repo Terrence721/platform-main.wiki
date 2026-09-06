@@ -9,6 +9,7 @@ This wiki is a set of short pointers, not a duplicate of the real documentation 
 - [Code Review Audit](./⭐-Code-Review-Audit) — the in-progress per-module, per-file review (issue [#32](https://github.com/Terrence721/platform-main/issues/32))
 - [Testing Strategy](./⭐-Testing-Strategy) — Vitest, the live HTML report, and a real 18x perf fix
 - [CI and Security](./⭐-CI-and-Security) — CodeQL findings, Dependabot remediation, Nx task-graph races
+- [Upstream Comparison](./⭐-Upstream-Comparison) — what real ngrx/platform has that this repo doesn't, and why (real gap vs. deliberate exclusion)
 
 ## Modules
 
