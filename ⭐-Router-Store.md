@@ -1,4 +1,4 @@
-`@ngrx/router-store` — real source, 157/157 tests passing (1 skipped), 0 lint errors. Surfaced a real [composition-over-inheritance](./⭐-Composition-Over-Inheritance) ripple: 3 call sites, in both production code and specs, relied on `Store`/`ActionsSubject` surface that the redesign had already removed — fixed by adapting to the composed `state$`/`asObservable()` API instead.
+`@ngrx/router-store` — real source, 159/159 tests passing (1 skipped), 0 lint errors. Surfaced a real [composition-over-inheritance](./⭐-Composition-Over-Inheritance) ripple: 3 call sites, in both production code and specs, relied on `Store`/`ActionsSubject` surface that the redesign had already removed — fixed by adapting to the composed `state$`/`asObservable()` API instead.
 
 This is the second module (after `effects`) to hit the predicted ripple from the `store` redesign, confirming the fix generalizes rather than being a one-off adaptation specific to `effects`.
 
