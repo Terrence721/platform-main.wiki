@@ -6,7 +6,7 @@ This wiki is a set of short pointers, not a duplicate of the real documentation 
 
 - [Composition over Inheritance](./⭐-Composition-Over-Inheritance) — why 6 real ngrx classes were redesigned off of `extends Observable`/`Subject`
 - [Schematics Consolidation](./⭐-Schematics-Consolidation) — 8 duplicated `ng-add` schematics merged into 1, on purpose, at a real cost
-- [Code Review Audit](./⭐-Code-Review-Audit) — the in-progress per-module, per-file review (issue [#32](https://github.com/Terrence721/platform-main/issues/32))
+- [Code Review Audit](./⭐-Code-Review-Audit) — the completed per-module, per-file review (issue [#32](https://github.com/Terrence721/platform-main/issues/32))
 - [Testing Strategy](./⭐-Testing-Strategy) — Vitest, the live HTML report, and a real 18x perf fix
 - [CI and Security](./⭐-CI-and-Security) — CodeQL findings, Dependabot remediation, Nx task-graph races
 - [Upstream Comparison](./⭐-Upstream-Comparison) — what real ngrx/platform has that this repo doesn't, and why (real gap vs. deliberate exclusion)
