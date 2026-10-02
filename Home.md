@@ -10,6 +10,7 @@ This wiki is a set of short pointers, not a duplicate of the real documentation 
 - [Testing Strategy](./⭐-Testing-Strategy) — Vitest, the live HTML report, and a real 18x perf fix
 - [CI and Security](./⭐-CI-and-Security) — CodeQL findings, Dependabot remediation, Nx task-graph races
 - [Upstream Comparison](./⭐-Upstream-Comparison) — what real ngrx/platform has that this repo doesn't, and why (real gap vs. deliberate exclusion)
+- [Helpdesk](./⭐-Helpdesk) — the real app that uses every module: a help desk with a NestJS API, PostgreSQL and sign-in ([#303](https://github.com/Terrence721/platform-main/issues/303))
 
 ## Modules
 
